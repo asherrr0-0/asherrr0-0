@@ -4,4 +4,4 @@
 
 <sub>any pronouns . he him is preferred .<sub>
 
-<sub> [my love 💗 ](https://github.com/YakultPawz) . [gunslol](https://guns.lol/aftonl)<sub>
+<sub> [my love 💗 ](https://github.com/YakultPawz)<sub> 
