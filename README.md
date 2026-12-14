@@ -2,3 +2,6 @@
 
 ![typing](https://readme-typing-svg.demolab.com?color=331d58&font=Xanh+Mono&lines=there+is+a+legend…;A+Legend+born+long+ago;About+a+wicked…;A+Wicked+man+no+one+knows;went+and+unraveled+six+innocent+little+souls)
 
+<sub>any pronouns . he him is preferred .<sub>
+
+<sub> [my love 💗 ](https://github.com/YakultPawz)<sub> 
