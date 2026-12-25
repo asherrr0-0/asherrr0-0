@@ -3,7 +3,7 @@
 
 ![typing](https://readme-typing-svg.demolab.com?color=dac79e&font=Xanh+Mono&lines=you+know+the+”circus+bunch”;or+whatever+they+call+themselves..;i+wonder+if+such+an+unlikely+group-;would+be+friends+if+it+werent;for+the+fact+that+they+work+together.;honestly,i+dont+know+if+i’d+consider-;anyone+here+a+”friend”…;i+consider+everyone+more+of+a+…;…;co-worker?;associate?;ermmm…;i+dont+have+the+luxury+of+friends.)
 <br />
-<sub><a href="https://dylel.straw.page">strawpage <a /> . <a href="https://asherl.atabook.org">新book <a />. prns.cc . gunslol<sub>
+<sub><a href="https://dylel.straw.page">strawpage <a /> . <a href="https://asherl.atabook.org">新book <a />. <a href="https://pronouns.cc/@asherl">prns.cc <a /> . gunslol<sub>
 
 <sub>any pronouns . he him is preferred .<sub>
 
