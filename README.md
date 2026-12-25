@@ -7,5 +7,7 @@
 
 <sub>any pronouns . he him is preferred .<sub>
 
-<sub> [my love 💗 ](https://github.com/YakultPawz)<sub> 
-<img width="263" height="263" alt="IMG_8357" src="https://github.com/user-attachments/assets/e459a50b-7f53-4c15-8f4d-d10b2c6fbf5f" />
+<sub><a href="https://github.com/YakultPawz">my love 💗 <a /><sub>
+<br />
+<img width="130" height="130" alt="IMG_8358" src="https://github.com/user-attachments/assets/14246883-b19b-4ea8-8bb3-6e1402eaa531" />
+
