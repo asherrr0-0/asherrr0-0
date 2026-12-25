@@ -8,3 +8,4 @@
 <sub>any pronouns . he him is preferred .<sub>
 
 <sub> [my love 💗 ](https://github.com/YakultPawz)<sub> 
+<img width="263" height="263" alt="IMG_8357" src="https://github.com/user-attachments/assets/e459a50b-7f53-4c15-8f4d-d10b2c6fbf5f" />
