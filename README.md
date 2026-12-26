@@ -12,3 +12,10 @@
 <img width="130" height="130" alt="IMG_8358" src="https://github.com/user-attachments/assets/14246883-b19b-4ea8-8bb3-6e1402eaa531" />
 <br />
 <sub>always free to c+h & int unless stated in name( ´ ▽ ` )<sub>
+
+
+
+<details>
+  <summary><b>interests</b></summary>
+<p><sub>dw . tdlosk . fnf . fnaf . vocaloid<sub></p>
+</details>
