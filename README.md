@@ -20,3 +20,8 @@
 <p><sub><a href="https://dylel.straw.page">strawpage <a /> . <a href="https://asherl.atabook.org">新book <a />. <a href="https://pronouns.cc/@asherl">prns.cc <a /> . <a href="https://guns.lol/picol">gunslol <a /><sub><p/>
 </details>
 </div>
+
+
+
+<br />
+    <sub>last updated 12/25/2026<sub>
