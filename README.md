@@ -2,15 +2,7 @@
 
 
 ![typing](https://readme-typing-svg.demolab.com?color=dac79e&font=Xanh+Mono&lines=you+know+the+”circus+bunch”;or+whatever+they+call+themselves..;i+wonder+if+such+an+unlikely+group-;would+be+friends+if+it+werent;for+the+fact+that+they+work+together.;honestly,i+dont+know+if+i’d+consider-;anyone+here+a+”friend”…;i+consider+everyone+more+of+a+…;…;co-worker?;associate?;ermmm…;i+dont+have+the+luxury+of+friends.)
-<br />
 
-<sub>any pronouns . he him is preferred .<sub>
-
-<sub><a href="https://github.com/YakultPawz">my love 💗<sub> <a />
-<br />
-<img width="130" height="130" alt="IMG_8358" src="https://github.com/user-attachments/assets/14246883-b19b-4ea8-8bb3-6e1402eaa531" />
-<br />
-<sub>always free to c+h & int unless stated in name( ´ ▽ ` )<sub>
 
 
 
