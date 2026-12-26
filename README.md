@@ -1,3 +1,5 @@
+![Visitors](https://api.visitorbadge.io/api/visitors?path=https%3A%2F%2Fgithub.com%2Fasherrr0-0&label=toons&labelColor=%23132136&countColor=%23dac79e&style=flat)
+
 <img width="1200" height="675" alt="IMG_8305" src="https://github.com/user-attachments/assets/ebdddfee-4e97-42cb-936a-cd0d677a761c" />
 
 
